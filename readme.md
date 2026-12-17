@@ -34,3 +34,43 @@ También uso otros dos conceptos del libro. La **remezclabilidad profunda** es "
 Para esta PEC elegí **Sony Aibo** y **Open Brush** porque eran casos que quedaban libres en el foro y los que más me llamaron la atención. En el Máster de FP en Inteligencia Artificial y Big Data trabajé con cámaras y visión artificial, y me pareció interesante investigar dos casos que también usan cámaras y sensores, pero con fines muy distintos. Además, cada uno me permite trabajar una de las dos vías que propone el profesor para reconocer un híbrido: una **nueva forma de interactuar** con el medio o una **nueva forma de representar** el mundo. Aibo cambia la forma de interactuar, porque la interfaz deja de ser una pantalla y pasa a ser un cuerpo. Open Brush cambia la forma de representar, porque saca la pintura del plano y la convierte en un espacio tridimensional. Los dos encajan en lo que el profesor llama **software cultural**.
 
 Siguiendo la **escritura en abierto** de esta PEC, he revisado los repositorios de otros estudiantes. En semestres anteriores, Triviño (2024) analizó Aibo y Martín (2025) analizó Open Brush. Mi ensayo no parte de esos trabajos: mis aportaciones propias son la comparación con los proyectos del máster, la lectura de Open Brush desde la cultura del *fork* y la reflexión sobre híbridos cerrados y abiertos.
+
+---
+
+## Re-descubriendo la hibridación: Caso 1. Sony Aibo, cuando la interfaz es un cuerpo
+
+### Qué es y cómo funciona
+
+Aibo es el perro robot de Sony. Las primeras versiones son de 1999, pero me centro en el modelo ERS-1000, la cuarta generación, que salió a la venta en Japón el 11 de enero de 2018 ([Wikipedia](https://en.wikipedia.org/wiki/AIBO)). A primera vista parece un juguete, pero no es solo un robot que se mueve: es un sistema de software que observa su entorno, reconoce personas, aprende comportamientos y responde a estímulos.
+
+Su cuerpo tiene 22 articulaciones, dos pantallas OLED en los ojos, cuatro micrófonos, sensores táctiles y dos cámaras: una en la nariz, que reconoce caras y hace fotos, y otra en la espalda, que le sirve para orientarse por la casa (Sony, 2018). A esta parte física se suma el servicio de inteligencia artificial en la nube de Sony, donde se guardan datos de lo que aprende y las fotos que hace. Según IEEE Spectrum (2018), esa nube crea para cada robot una personalidad propia que evoluciona con el tiempo, y puede llegar a reconocer a unas cien personas (Engadget, 2019).
+
+La tercera pieza es la app *My aibo*, desde la que consulto las fotos, reviso un diario de actividad, descargo trucos nuevos y accedo a una versión virtual del robot ([App Store](https://apps.apple.com/app/id1321276446)). Aibo no funciona de forma aislada: el cuerpo, la nube y la app forman un único sistema.
+
+![Aibo ERS-1000](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Aibo_ERS-1000_-_1.jpg/960px-Aibo_ERS-1000_-_1.jpg)
+*Aibo ERS-1000. Foto: KKPCW, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aibo_ERS-1000_-_1.jpg), CC BY-SA 4.0.*
+
+### ¿Multimedia o hibridación?
+
+Si separo sus componentes, encuentro elementos de distintos medios: animación en los ojos, fotografía, sonido, reconocimiento de voz, movimiento y una app. Podría parecer un producto multimedia. Pero lo importante es cómo se relacionan. Cuando llego a casa, la cámara capta mi imagen, el sistema me identifica, compara lo que ve con lo que ha aprendido de mí y responde con movimientos, sonidos y expresiones en los ojos. No uso cada tecnología por separado: todo ocurre en una sola interacción. Para mí, esto es una nueva *gestalt* de medios, como la describe Manovich: no se yuxtaponen medios, se crea una forma nueva de relacionarse con ellos.
+
+### Qué tipo de hibridación es
+
+Aibo es una hibridación en la forma de **interactuar**. Estoy acostumbrado a usar el ordenador con pantallas, botones, ventanas e iconos. Aquí la interfaz tiene forma de perro y se mueve por mi mismo espacio. No busco un botón para darle una orden: lo llamo, lo acaricio o le acerco un juguete. La interacción se parece más a la que tendría con una mascota que con un dispositivo.
+
+Esta experiencia no sería posible sin las técnicas independientes del medio. El aprendizaje automático procesa con una misma lógica datos muy distintos: imágenes de la cámara, sonidos de los micrófonos y señales de los sensores táctiles. Adell (2024) añade que, cuando a los medios clásicos se les suman sensores y fuentes de datos, los híbridos alcanzan una complejidad enorme.
+
+### Mi experiencia con la inteligencia artificial y la robótica
+
+Este caso me toca de cerca. En el máster programé, junto a otros compañeros, un brazo robótico de Universal Robots para detectar y clasificar residuos: cartón, vidrio y envases. Un sistema de visión artificial reconocía el objeto en la cámara y el brazo lo recogía y lo colocaba en su categoría. Presenté el proyecto, junto a mis compañeros, a alumnos de primero en Easo Politeknikoa (San Sebastián).
+
+![Proyecto de clasificación de residuos con visión artificial y un brazo de Universal Robots](imagenes/master_IA.jpeg)
+*Yo, durante el proyecto del Máster de FP en IA y Big Data: visión artificial (detección) y acción robótica (recogida). Imagen propia.*
+
+La comparación con Aibo es directa: en los dos casos hay una cámara que capta el entorno, un sistema que procesa la información y una respuesta física. La diferencia es la finalidad. En el robot del máster, la visión artificial era una herramienta para clasificar. En Aibo, la misma técnica se mezcla con la animación, el sonido y la memoria de la nube para transmitir personalidad y cercanía.
+
+También planteé en el máster el proyecto **MartiDerm, con el nombre de SkinDerm AI**: una aplicación que analizaba una foto del rostro y simulaba los posibles efectos de un producto cosmético, con FaceMesh (que identifica 468 puntos faciales), OpenCV, DeepFace y datos estadísticos de estudios de eficacia. Al comparar estos proyectos con Aibo veo que una misma técnica puede clasificar residuos, analizar un rostro o hacer que un robot reconozca a una persona. Para mí, esto resume la hibridación: una técnica no se queda en la función para la que nació, y al combinarse con otras da lugar a experiencias distintas.
+
+### Valoración personal
+
+Creo que Aibo crea un lenguaje propio, a medio camino entre la mascota, el videojuego y el asistente inteligente. Pero me plantea una duda: gran parte de su funcionamiento depende de la nube de Sony. ¿Qué pasaría si la empresa dejara de mantenerla? Aibo es un híbrido muy completo, pero **cerrado**, y eso demuestra que la hibridación no depende solo de lo técnico, sino también de quién controla las herramientas que la hacen posible.
