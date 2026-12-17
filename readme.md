@@ -74,3 +74,41 @@ También planteé en el máster el proyecto **MartiDerm, con el nombre de SkinDe
 ### Valoración personal
 
 Creo que Aibo crea un lenguaje propio, a medio camino entre la mascota, el videojuego y el asistente inteligente. Pero me plantea una duda: gran parte de su funcionamiento depende de la nube de Sony. ¿Qué pasaría si la empresa dejara de mantenerla? Aibo es un híbrido muy completo, pero **cerrado**, y eso demuestra que la hibridación no depende solo de lo técnico, sino también de quién controla las herramientas que la hacen posible.
+
+---
+
+## Re-descubriendo la hibridación: Caso 2. Open Brush, pintar dentro del cuadro
+
+### Qué es y cómo funciona
+
+Open Brush es una aplicación de realidad virtual para pintar en tres dimensiones. Con unas gafas de RV y los mandos, elijo colores, pinceles y herramientas, y dibujo directamente en el espacio: los trazos se quedan suspendidos a mi alrededor. Lo que más me llama la atención es que no pinto sobre una superficie plana: puedo moverme alrededor de mis creaciones, verlas desde distintos puntos e incluso caminar entre ellas.
+
+Su historia es clave para este ensayo. Nació como **Tilt Brush**, creada por el estudio Skillman & Hackett y lanzada por Google en 2016 ([Wikipedia](https://en.wikipedia.org/wiki/Tilt_Brush)). El 26 de enero de 2021, Google dejó de desarrollarla y publicó el código en GitHub con licencia Apache 2.0. A partir de ahí, una comunidad de desarrolladores hizo un *fork* y la siguió desarrollando como Open Brush, que hoy mantiene la Icosa Foundation (Brown University, s. f.; Icosa Foundation, s. f.). Ha añadido funciones nuevas, como el modo multijugador para pintar con otras personas en el mismo espacio ([Road to VR](https://www.roadtovr.com/?p=123200)).
+
+![Tilt Brush, origen de Open Brush](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tilt_Brush_at_Google_Cloud_Next_2017.jpg/960px-Tilt_Brush_at_Google_Cloud_Next_2017.jpg)
+*Demostración de Tilt Brush en Google Cloud Next 2017. Foto: Dllu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tilt_Brush_at_Google_Cloud_Next_2017.jpg), CC BY-SA 4.0.*
+
+### ¿Multimedia o hibridación?
+
+Open Brush reúne técnicas de disciplinas que antes estaban separadas. De la **pintura** toma el pincel, el color, el trazo y el gesto de la mano. Del **modelado 3D**, el volumen y la geometría. De la **realidad virtual**, el seguimiento del cuerpo y un espacio por el que moverse. Y de la **animación**, pinceles que brillan, se mueven o reaccionan al sonido.
+
+Lo importante no es que reúna estas técnicas, sino que las fusiona en una forma de expresión diferente. Una pincelada tradicional se queda en una superficie; en Open Brush, el mismo gesto se convierte en un objeto tridimensional que ocupa espacio. No miro el cuadro desde fuera: entro en él. Es lo que Manovich describe cuando dice que las propiedades y técnicas de distintos medios, convertidas en software, se combinan "por vías que antes resultaban imposibles" (Manovich, 2013, p. 183).
+
+### Qué tipo de hibridación es
+
+Open Brush es una hibridación en la forma de **representar**. Cuando abro un programa de diseño, trabajo sobre un plano, e incluso con herramientas 3D dependo de una pantalla. En Open Brush, el propio espacio se convierte en el soporte. Aquí veo la diferencia entre técnicas específicas e independientes del medio: el desenfoque solo funciona en imágenes de mapa de bits y la extrusión solo en curvas vectoriales (Manovich, 2013, p. 264), pero Open Brush toma la pincelada, una técnica de la imagen 2D, y la aplica a datos tridimensionales. El trazo deja de ser una marca y se convierte en un objeto con volumen.
+
+Es también un ejemplo de **remezclabilidad profunda**: no se mezclan imágenes o contenidos, sino técnicas de creación de medios distintos. El resultado tiene una **estética de la hibridez** propia, que no es exactamente pintura, ni escultura, ni modelado 3D.
+
+![Interfaz de Open Brush dentro de una escena pintada en realidad virtual](https://raw.githubusercontent.com/icosa-foundation/open-brush-docs/master/.gitbook/assets/image%20%283%29.png)
+*Interfaz de Open Brush flotando dentro de una escena pintada en realidad virtual. Imagen: Icosa Foundation, [documentación de Open Brush](https://docs.openbrush.app).*
+
+### Un híbrido que vive en GitHub
+
+Hay otro aspecto de Open Brush que va más allá de su funcionamiento: su historia. Cuando Google abandonó Tilt Brush, el proyecto podía haber desaparecido. Al publicar el código, otras personas pudieron retomarlo. McMillan (2012) explica que, con Git y GitHub, el *fork* dejó de verse como algo negativo y pasó a ser la forma normal de mejorar un proyecto: copiarlo, cambiarlo y compartir los cambios. Gea (2022) habla del **crowdsourcing** y de la co-creación como base del conocimiento abierto, con ejemplos como Wikipedia o Linux, y de herramientas como los repositorios y las *pull requests*. Open Brush es exactamente eso: un medio híbrido que la **cultura participativa** mantiene vivo.
+
+Esto tiene mucho que ver con cómo hago esta PEC. Publicar el ensayo en un repositorio de GitHub con licencia **Creative Commons** no es solo una forma de entregarlo: me permite compartirlo, ver su evolución y que otras personas lo reutilicen.
+
+### Valoración personal
+
+Como desarrollador web, estoy acostumbrado a diseñar sobre superficies planas: columnas, botones e imágenes dentro de una pantalla. Open Brush me hace plantearme algo que daba por hecho: ¿por qué diseño siempre sobre un plano? Quizá la "hoja en blanco" de los programas de diseño responde más a la herencia del papel que a un límite real de la tecnología. Para mí, esta es su mayor aportación: no añade herramientas a un programa de pintura, sino que cambia el propio espacio de creación. Además, a diferencia de Aibo, es un híbrido **abierto**: si su creador lo abandona, la comunidad puede mantenerlo y adaptarlo.
