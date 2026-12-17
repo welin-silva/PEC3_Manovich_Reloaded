@@ -112,3 +112,23 @@ Esto tiene mucho que ver con cómo hago esta PEC. Publicar el ensayo en un repos
 ### Valoración personal
 
 Como desarrollador web, estoy acostumbrado a diseñar sobre superficies planas: columnas, botones e imágenes dentro de una pantalla. Open Brush me hace plantearme algo que daba por hecho: ¿por qué diseño siempre sobre un plano? Quizá la "hoja en blanco" de los programas de diseño responde más a la herencia del papel que a un límite real de la tecnología. Para mí, esta es su mayor aportación: no añade herramientas a un programa de pintura, sino que cambia el propio espacio de creación. Además, a diferencia de Aibo, es un híbrido **abierto**: si su creador lo abandona, la comunidad puede mantenerlo y adaptarlo.
+
+---
+
+## Conclusiones
+
+Los dos casos representan las dos vías de hibridación que he trabajado en esta PEC. Aibo cambia la manera de **interactuar** con el software: la interfaz sale de la pantalla y se convierte en un cuerpo que ve, escucha, recuerda y responde. Open Brush cambia la manera de **representar**: la pincelada pasa del plano a un objeto tridimensional por el que se puede caminar. En ambos casos, lo que hace posible el híbrido son técnicas independientes del medio, como el aprendizaje automático en Aibo o los algoritmos de trazo y geometría en Open Brush.
+
+Los proyectos del máster, el robot clasificador de residuos y SkinDerm AI, me han ayudado a entender que una misma técnica, la visión artificial, puede tener usos muy distintos según cómo se combine con otras.
+
+| | **Sony Aibo** | **Open Brush** |
+|---|---|---|
+| **Medios y técnicas que se fusionan** | Animación de personaje, visión artificial, reconocimiento de voz, aprendizaje automático, fotografía, app móvil | Pintura, modelado 3D, realidad virtual, animación |
+| **Dónde se produce la hibridación** | En la **interfaz**: un cuerpo que reconoce y responde | En la **representación**: la pincelada se convierte en un objeto 3D |
+| **Técnica independiente del medio clave** | Aprendizaje automático sobre imagen, sonido y tacto | Algoritmos de trazo y geometría aplicados a datos 3D |
+| **Estética de la hibridez** | Mascota, videojuego y asistente inteligente a la vez | Ni pintura ni escultura: un cuadro por el que se camina |
+| **Modelo** | Cerrado: depende de la nube y los servicios de Sony | Abierto: código libre y comunidad (Icosa Foundation) |
+
+Hay una última diferencia que añadiría a la reflexión de Manovich: no todos los híbridos evolucionan igual. Aibo depende de una empresa que controla su infraestructura; Open Brush puede seguir creciendo gracias a una comunidad con acceso a su código. Si en 2013 la gran pregunta era cómo el software mezcla los medios, hoy añadiría otra: quién controla esa mezcla y qué posibilidades hay de modificarla o mantenerla en el futuro.
+
+En definitiva, esta PEC me ha servido para entender que la hibridación no consiste en juntar tecnologías, sino en lo que aparece cuando empiezan a trabajar juntas y cambian la manera de interactuar, crear y representar el mundo.
