@@ -163,4 +163,6 @@ En definitiva, esta PEC me ha servido para entender que la hibridación no consi
 
 ---
 
+**Uso de la IA.** He utilizado Claude (Anthropic) y ChatGPT (OpenAI) como apoyo para explorar posibles casos, localizar y organizar fuentes, revisar la redacción y dar formato Markdown al repositorio.
+
 **Licencia:** Material Creative Commons desarrollado bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Las imágenes tienen la licencia indicada en su pie de foto.
