@@ -6,7 +6,7 @@
 **Asignatura:** Cultura Digital (20.644), Universitat Oberta de Catalunya<br>
 **Fecha:** diciembre de 2026
 
-![Aibo de Sony expuesto en el CCCB](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/AIBO_Sony.jpg/960px-AIBO_Sony.jpg)
+![Aibo de Sony expuesto en el CCCB](imagenes/Aibo_CCCB.jpg)
 *Aibo de Sony en la exposición "IA: Intel·ligència artificial" del CCCB (Barcelona). Foto: Aniol, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AIBO_Sony.jpg), CC BY-SA 4.0.*
 
 ---
@@ -47,7 +47,7 @@ Su cuerpo tiene 22 articulaciones, dos pantallas OLED en los ojos, cuatro micró
 
 La tercera pieza es la app *My aibo*, desde la que consulto las fotos, reviso un diario de actividad, descargo trucos nuevos y accedo a una versión virtual del robot ([App Store](https://apps.apple.com/app/id1321276446)). Aibo no funciona de forma aislada: el cuerpo, la nube y la app forman un único sistema.
 
-![Aibo ERS-1000](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Aibo_ERS-1000_-_1.jpg/960px-Aibo_ERS-1000_-_1.jpg)
+![Aibo ERS-1000](imagenes/Aibo_ERS-1000.jpg)
 *Aibo ERS-1000. Foto: KKPCW, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aibo_ERS-1000_-_1.jpg), CC BY-SA 4.0.*
 
 ### ¿Multimedia o hibridación?
@@ -85,7 +85,7 @@ Open Brush es una aplicación de realidad virtual para pintar en tres dimensione
 
 Su historia es clave para este ensayo. Nació como **Tilt Brush**, creada por el estudio Skillman & Hackett y lanzada por Google en 2016 ([Wikipedia](https://en.wikipedia.org/wiki/Tilt_Brush)). El 26 de enero de 2021, Google dejó de desarrollarla y publicó el código en GitHub con licencia Apache 2.0. A partir de ahí, una comunidad de desarrolladores hizo un *fork* y la siguió desarrollando como Open Brush, que hoy mantiene la Icosa Foundation (Brown University, s. f.; Icosa Foundation, s. f.). Ha añadido funciones nuevas, como el modo multijugador para pintar con otras personas en el mismo espacio ([Road to VR](https://www.roadtovr.com/?p=123200)).
 
-![Tilt Brush, origen de Open Brush](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tilt_Brush_at_Google_Cloud_Next_2017.jpg/960px-Tilt_Brush_at_Google_Cloud_Next_2017.jpg)
+![Tilt Brush, origen de Open Brush](imagenes/TiltBrush_Google_Cloud_Next_2017.jpg)
 *Demostración de Tilt Brush en Google Cloud Next 2017. Foto: Dllu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tilt_Brush_at_Google_Cloud_Next_2017.jpg), CC BY-SA 4.0.*
 
 ### ¿Multimedia o hibridación?
@@ -100,7 +100,7 @@ Open Brush es una hibridación en la forma de **representar**. Cuando abro un pr
 
 Es también un ejemplo de **remezclabilidad profunda**: no se mezclan imágenes o contenidos, sino técnicas de creación de medios distintos. El resultado tiene una **estética de la hibridez** propia, que no es exactamente pintura, ni escultura, ni modelado 3D.
 
-![Interfaz de Open Brush dentro de una escena pintada en realidad virtual](https://raw.githubusercontent.com/icosa-foundation/open-brush-docs/master/.gitbook/assets/image%20%283%29.png)
+![Interfaz de Open Brush dentro de una escena pintada en realidad virtual](imagenes/OpenBrush_dentro.png)
 *Interfaz de Open Brush flotando dentro de una escena pintada en realidad virtual. Imagen: Icosa Foundation, [documentación de Open Brush](https://docs.openbrush.app).*
 
 ### Un híbrido que vive en GitHub
