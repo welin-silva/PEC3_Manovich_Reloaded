@@ -132,3 +132,35 @@ Los proyectos del máster, el robot clasificador de residuos y SkinDerm AI, me h
 Hay una última diferencia que añadiría a la reflexión de Manovich: no todos los híbridos evolucionan igual. Aibo depende de una empresa que controla su infraestructura; Open Brush puede seguir creciendo gracias a una comunidad con acceso a su código. Si en 2013 la gran pregunta era cómo el software mezcla los medios, hoy añadiría otra: quién controla esa mezcla y qué posibilidades hay de modificarla o mantenerla en el futuro.
 
 En definitiva, esta PEC me ha servido para entender que la hibridación no consiste en juntar tecnologías, sino en lo que aparece cuando empiezan a trabajar juntas y cambian la manera de interactuar, crear y representar el mundo.
+
+---
+
+## Referencias y bibliografía
+
+### Bibliografía de la asignatura
+
+- Adell Español, F. (2024). *Fundamentos y evolución de la multimedia* [Recurso de aprendizaje, PID_00297588]. Universitat Oberta de Catalunya.
+- Gea, M. (2022). Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto. En J. Alberich y D. Sánchez-Mesa (Eds.), *Transmedialización y crowdsourcing en la cultura mediática contemporánea* (pp. 35-57). Editorial Universidad de Granada. https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
+- Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+- McMillan, R. (2012, 21 de febrero). Lord of the Files: How GitHub Tamed Free Software (And More). *Wired*. https://github.com/WiredEnterprise/Lord-of-the-Files
+
+### Trabajos de otros estudiantes consultados
+
+- Martín Fernández, C. (2025). *PEC3 — Manovich Reloaded* [Repositorio]. GitHub. https://github.com/cmartin04/PEC3_Manovich_Reloaded
+- Triviño Monje, J. A. (2024). *PEC3: Visionando el futuro con las gafas de Manovich* [Repositorio]. GitHub. https://github.com/JATrivino-UOC/PEC3_Manovich_Reloaded
+
+### Fuentes de los casos
+
+- Brown University. (s. f.). *Tilt Brush/Open Brush*. VR Software Wiki. https://www.vrwiki.cs.brown.edu/vr-modeling-software/tiltbrushopenbrush
+- Engadget. (2019, 27 de febrero). *Sony Aibo review: Just get a puppy*. https://www.engadget.com/2019/02/27/sony-aibo-review-just-get-a-puppy/
+- Icosa Foundation. (s. f.). *Open Brush* [Repositorio de código]. GitHub. https://github.com/icosa-foundation/open-brush
+- IEEE Spectrum. (2018). *Sony's Aibo robot dog is coming to America*. https://spectrum.ieee.org/sony-aibo-robot-dog-is-coming-to-america
+- Road to VR. (s. f.). *Open Brush, open source successor to Tilt Brush, now has multiplayer*. https://www.roadtovr.com/?p=123200
+- Sony Group Corporation. (2018). *Help Guide ERS-1000*. https://helpguide.sony.net/aibo/ers1000/v1/en/print.pdf
+- Sony Group Corporation. (s. f.). *My aibo* [Aplicación móvil]. App Store. https://apps.apple.com/app/id1321276446
+- Wikipedia. (s. f.). *AIBO*. https://en.wikipedia.org/wiki/AIBO
+- Wikipedia. (s. f.). *Tilt Brush*. https://en.wikipedia.org/wiki/Tilt_Brush
+
+---
+
+**Licencia:** Material Creative Commons desarrollado bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Las imágenes tienen la licencia indicada en su pie de foto.
